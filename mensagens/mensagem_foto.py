@@ -1,0 +1,10 @@
+from mensagens.mensagem_base import MensagemBase
+
+class MensagemFoto(MensagemBase):
+    def __init__(self, texto: str, arquivo: str, formato: str):
+        super().__init__(texto)
+        self._arquivo = arquivo
+        self._formato = formato
+
+    def __str__(self):
+        return f"[Foto] {self._texto} ({self._arquivo}.{self._formato})"
